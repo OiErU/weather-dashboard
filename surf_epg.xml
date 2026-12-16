@@ -48,587 +48,35 @@
     <display-name>MEO Lagide</display-name>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/logos/lagide.png?v=2" />
   </channel>
-  <programme start="20261215000000 +0000" stop="20261215060000 +0000" channel="ericeira-surfline">
-    <title lang="en">🌊 0.8m @ 9s OFFSHORE</title>
-    <desc lang="en">0.8m swell (AI error)
-
-🌊 Swell: 0.8m @ 9s
-💨 Wind: 7.0km/h ESE (OFFSHORE)
-💨 Gusts: 13.0km/h
-🌊 Wind waves: 0.0m</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
-  </programme>
-  <programme start="20261215000000 +0000" stop="20261215060000 +0000" channel="ericeira-meo">
-    <title lang="en">🌊 0.8m @ 9s OFFSHORE</title>
-    <desc lang="en">0.8m swell (AI error)
-
-🌊 Swell: 0.8m @ 9s
-💨 Wind: 7.0km/h ESE (OFFSHORE)
-💨 Gusts: 13.0km/h
-🌊 Wind waves: 0.0m</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
-  </programme>
-  <programme start="20261215000000 +0000" stop="20261215060000 +0000" channel="supertubos-surfline">
-    <title lang="en">🌊 0.7m @ 9s CROSS</title>
-    <desc lang="en">0.7m swell (AI error)
-
-🌊 Swell: 0.7m @ 9s
-💨 Wind: 6.0km/h ESE (CROSS)
-💨 Gusts: 9.0km/h
-🌊 Wind waves: 0.0m</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
-  </programme>
-  <programme start="20261215000000 +0000" stop="20261215060000 +0000" channel="supertubos-meo">
-    <title lang="en">🌊 0.7m @ 9s CROSS</title>
-    <desc lang="en">0.7m swell (AI error)
-
-🌊 Swell: 0.7m @ 9s
-💨 Wind: 6.0km/h ESE (CROSS)
-💨 Gusts: 9.0km/h
-🌊 Wind waves: 0.0m</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
-  </programme>
-  <programme start="20261215000000 +0000" stop="20261215060000 +0000" channel="molheleste-surfline">
-    <title lang="en">🌊 0.7m @ 9s OFFSHORE</title>
-    <desc lang="en">0.7m swell (AI error)
-
-🌊 Swell: 0.7m @ 9s
-💨 Wind: 6.0km/h ESE (OFFSHORE)
-💨 Gusts: 9.0km/h
-🌊 Wind waves: 0.0m</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
-  </programme>
-  <programme start="20261215000000 +0000" stop="20261215060000 +0000" channel="molheleste-meo">
-    <title lang="en">🌊 0.7m @ 9s OFFSHORE</title>
-    <desc lang="en">0.7m swell (AI error)
-
-🌊 Swell: 0.7m @ 9s
-💨 Wind: 6.0km/h ESE (OFFSHORE)
-💨 Gusts: 9.0km/h
-🌊 Wind waves: 0.0m</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
-  </programme>
-  <programme start="20261215000000 +0000" stop="20261215060000 +0000" channel="baia-meo">
-    <title lang="en">🌊 0.7m @ 9s OFFSHORE</title>
-    <desc lang="en">0.7m swell (AI error)
-
-🌊 Swell: 0.7m @ 9s
-💨 Wind: 6.0km/h ESE (OFFSHORE)
-💨 Gusts: 9.0km/h
-🌊 Wind waves: 0.0m</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
-  </programme>
-  <programme start="20261215000000 +0000" stop="20261215060000 +0000" channel="cantinho-surfline">
-    <title lang="en">🌊 0.7m @ 9s OFFSHORE</title>
-    <desc lang="en">0.7m swell (AI error)
-
-🌊 Swell: 0.7m @ 9s
-💨 Wind: 6.0km/h ESE (OFFSHORE)
-💨 Gusts: 9.0km/h
-🌊 Wind waves: 0.0m</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
-  </programme>
-  <programme start="20261215000000 +0000" stop="20261215060000 +0000" channel="cantinho-meo">
-    <title lang="en">🌊 0.7m @ 9s OFFSHORE</title>
-    <desc lang="en">0.7m swell (AI error)
-
-🌊 Swell: 0.7m @ 9s
-💨 Wind: 6.0km/h ESE (OFFSHORE)
-💨 Gusts: 9.0km/h
-🌊 Wind waves: 0.0m</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
-  </programme>
-  <programme start="20261215000000 +0000" stop="20261215060000 +0000" channel="baleal-surfline">
-    <title lang="en">🌊 0.7m @ 9s CROSS</title>
-    <desc lang="en">0.7m swell (AI error)
-
-🌊 Swell: 0.7m @ 9s
-💨 Wind: 6.0km/h ESE (CROSS)
-💨 Gusts: 9.0km/h
-🌊 Wind waves: 0.0m</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
-  </programme>
-  <programme start="20261215000000 +0000" stop="20261215060000 +0000" channel="lagide-surfline">
-    <title lang="en">🌊 0.7m @ 9s CROSS</title>
-    <desc lang="en">0.7m swell (AI error)
-
-🌊 Swell: 0.7m @ 9s
-💨 Wind: 6.0km/h ESE (CROSS)
-💨 Gusts: 9.0km/h
-🌊 Wind waves: 0.0m</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
-  </programme>
-  <programme start="20261215000000 +0000" stop="20261215060000 +0000" channel="lagide-meo">
-    <title lang="en">🌊 0.7m @ 9s CROSS</title>
-    <desc lang="en">0.7m swell (AI error)
-
-🌊 Swell: 0.7m @ 9s
-💨 Wind: 6.0km/h ESE (CROSS)
-💨 Gusts: 9.0km/h
-🌊 Wind waves: 0.0m</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
-  </programme>
-  <programme start="20261215060000 +0000" stop="20261215120000 +0000" channel="ericeira-surfline">
-    <title lang="en">⭐⭐ 1.0m @ 18s OFFSHORE</title>
-    <desc lang="en">1.0m swell (AI error)
-
-🌊 Swell: 1.0m @ 18s
-💨 Wind: 8.0km/h ESE (OFFSHORE)
-💨 Gusts: 17.0km/h
-🌊 Wind waves: 0.0m
-
-📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
-  </programme>
-  <programme start="20261215060000 +0000" stop="20261215120000 +0000" channel="ericeira-meo">
-    <title lang="en">⭐⭐ 1.0m @ 18s OFFSHORE</title>
-    <desc lang="en">1.0m swell (AI error)
-
-🌊 Swell: 1.0m @ 18s
-💨 Wind: 8.0km/h ESE (OFFSHORE)
-💨 Gusts: 17.0km/h
-🌊 Wind waves: 0.0m
-
-📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
-  </programme>
-  <programme start="20261215060000 +0000" stop="20261215120000 +0000" channel="supertubos-surfline">
-    <title lang="en">🌊 1.0m @ 18s CROSS</title>
-    <desc lang="en">1.0m swell (AI error)
-
-🌊 Swell: 1.0m @ 18s
-💨 Wind: 9.0km/h ESE (CROSS)
-💨 Gusts: 14.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
-  </programme>
-  <programme start="20261215060000 +0000" stop="20261215120000 +0000" channel="supertubos-meo">
-    <title lang="en">🌊 1.0m @ 18s CROSS</title>
-    <desc lang="en">1.0m swell (AI error)
-
-🌊 Swell: 1.0m @ 18s
-💨 Wind: 9.0km/h ESE (CROSS)
-💨 Gusts: 14.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
-  </programme>
-  <programme start="20261215060000 +0000" stop="20261215120000 +0000" channel="molheleste-surfline">
-    <title lang="en">⭐⭐ 1.0m @ 18s OFFSHORE</title>
-    <desc lang="en">1.0m swell (AI error)
-
-🌊 Swell: 1.0m @ 18s
-💨 Wind: 9.0km/h ESE (OFFSHORE)
-💨 Gusts: 14.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
-  </programme>
-  <programme start="20261215060000 +0000" stop="20261215120000 +0000" channel="molheleste-meo">
-    <title lang="en">⭐⭐ 1.0m @ 18s OFFSHORE</title>
-    <desc lang="en">1.0m swell (AI error)
-
-🌊 Swell: 1.0m @ 18s
-💨 Wind: 9.0km/h ESE (OFFSHORE)
-💨 Gusts: 14.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
-  </programme>
-  <programme start="20261215060000 +0000" stop="20261215120000 +0000" channel="baia-meo">
-    <title lang="en">⭐⭐ 1.0m @ 18s OFFSHORE</title>
-    <desc lang="en">1.0m swell (AI error)
-
-🌊 Swell: 1.0m @ 18s
-💨 Wind: 9.0km/h ESE (OFFSHORE)
-💨 Gusts: 14.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
-  </programme>
-  <programme start="20261215060000 +0000" stop="20261215120000 +0000" channel="cantinho-surfline">
-    <title lang="en">⭐⭐ 1.0m @ 18s OFFSHORE</title>
-    <desc lang="en">1.0m swell (AI error)
-
-🌊 Swell: 1.0m @ 18s
-💨 Wind: 9.0km/h ESE (OFFSHORE)
-💨 Gusts: 14.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
-  </programme>
-  <programme start="20261215060000 +0000" stop="20261215120000 +0000" channel="cantinho-meo">
-    <title lang="en">⭐⭐ 1.0m @ 18s OFFSHORE</title>
-    <desc lang="en">1.0m swell (AI error)
-
-🌊 Swell: 1.0m @ 18s
-💨 Wind: 9.0km/h ESE (OFFSHORE)
-💨 Gusts: 14.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
-  </programme>
-  <programme start="20261215060000 +0000" stop="20261215120000 +0000" channel="baleal-surfline">
-    <title lang="en">🌊 1.0m @ 18s CROSS</title>
-    <desc lang="en">1.0m swell (AI error)
-
-🌊 Swell: 1.0m @ 18s
-💨 Wind: 9.0km/h ESE (CROSS)
-💨 Gusts: 14.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
-  </programme>
-  <programme start="20261215060000 +0000" stop="20261215120000 +0000" channel="lagide-surfline">
-    <title lang="en">🌊 1.0m @ 18s CROSS</title>
-    <desc lang="en">1.0m swell (AI error)
-
-🌊 Swell: 1.0m @ 18s
-💨 Wind: 9.0km/h ESE (CROSS)
-💨 Gusts: 14.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
-  </programme>
-  <programme start="20261215060000 +0000" stop="20261215120000 +0000" channel="lagide-meo">
-    <title lang="en">🌊 1.0m @ 18s CROSS</title>
-    <desc lang="en">1.0m swell (AI error)
-
-🌊 Swell: 1.0m @ 18s
-💨 Wind: 9.0km/h ESE (CROSS)
-💨 Gusts: 14.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
-  </programme>
-  <programme start="20261215120000 +0000" stop="20261215180000 +0000" channel="ericeira-surfline">
-    <title lang="en">🌊 1.9m @ 18s CROSS</title>
-    <desc lang="en">1.9m swell (AI error)
-
-🌊 Swell: 1.9m @ 18s
-💨 Wind: 9.0km/h SE (CROSS)
-💨 Gusts: 18.0km/h
-🌊 Wind waves: 0.0m
-
-📋 Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
-  </programme>
-  <programme start="20261215120000 +0000" stop="20261215180000 +0000" channel="ericeira-meo">
-    <title lang="en">🌊 1.9m @ 18s CROSS</title>
-    <desc lang="en">1.9m swell (AI error)
-
-🌊 Swell: 1.9m @ 18s
-💨 Wind: 9.0km/h SE (CROSS)
-💨 Gusts: 18.0km/h
-🌊 Wind waves: 0.0m
-
-📋 Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
-  </programme>
-  <programme start="20261215120000 +0000" stop="20261215180000 +0000" channel="supertubos-surfline">
-    <title lang="en">🌊 1.9m @ 18s CROSS</title>
-    <desc lang="en">1.9m swell (AI error)
-
-🌊 Swell: 1.9m @ 18s
-💨 Wind: 14.0km/h SE (CROSS)
-💨 Gusts: 24.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
-  </programme>
-  <programme start="20261215120000 +0000" stop="20261215180000 +0000" channel="supertubos-meo">
-    <title lang="en">🌊 1.9m @ 18s CROSS</title>
-    <desc lang="en">1.9m swell (AI error)
-
-🌊 Swell: 1.9m @ 18s
-💨 Wind: 14.0km/h SE (CROSS)
-💨 Gusts: 24.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
-  </programme>
-  <programme start="20261215120000 +0000" stop="20261215180000 +0000" channel="molheleste-surfline">
-    <title lang="en">🌊 1.9m @ 18s CROSS</title>
-    <desc lang="en">1.9m swell (AI error)
-
-🌊 Swell: 1.9m @ 18s
-💨 Wind: 14.0km/h SE (CROSS)
-💨 Gusts: 24.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
-  </programme>
-  <programme start="20261215120000 +0000" stop="20261215180000 +0000" channel="molheleste-meo">
-    <title lang="en">🌊 1.9m @ 18s CROSS</title>
-    <desc lang="en">1.9m swell (AI error)
-
-🌊 Swell: 1.9m @ 18s
-💨 Wind: 14.0km/h SE (CROSS)
-💨 Gusts: 24.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
-  </programme>
-  <programme start="20261215120000 +0000" stop="20261215180000 +0000" channel="baia-meo">
-    <title lang="en">⭐⭐ 1.9m @ 18s OFFSHORE</title>
-    <desc lang="en">1.9m swell (AI error)
-
-🌊 Swell: 1.9m @ 18s
-💨 Wind: 14.0km/h SE (OFFSHORE)
-💨 Gusts: 24.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
-  </programme>
-  <programme start="20261215120000 +0000" stop="20261215180000 +0000" channel="cantinho-surfline">
-    <title lang="en">⭐⭐ 1.9m @ 18s OFFSHORE</title>
-    <desc lang="en">1.9m swell (AI error)
-
-🌊 Swell: 1.9m @ 18s
-💨 Wind: 14.0km/h SE (OFFSHORE)
-💨 Gusts: 24.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
-  </programme>
-  <programme start="20261215120000 +0000" stop="20261215180000 +0000" channel="cantinho-meo">
-    <title lang="en">⭐⭐ 1.9m @ 18s OFFSHORE</title>
-    <desc lang="en">1.9m swell (AI error)
-
-🌊 Swell: 1.9m @ 18s
-💨 Wind: 14.0km/h SE (OFFSHORE)
-💨 Gusts: 24.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
-  </programme>
-  <programme start="20261215120000 +0000" stop="20261215180000 +0000" channel="baleal-surfline">
-    <title lang="en">⭐⭐ 1.9m @ 18s OFFSHORE</title>
-    <desc lang="en">1.9m swell (AI error)
-
-🌊 Swell: 1.9m @ 18s
-💨 Wind: 14.0km/h SE (OFFSHORE)
-💨 Gusts: 24.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
-  </programme>
-  <programme start="20261215120000 +0000" stop="20261215180000 +0000" channel="lagide-surfline">
-    <title lang="en">⭐⭐ 1.9m @ 18s OFFSHORE</title>
-    <desc lang="en">1.9m swell (AI error)
-
-🌊 Swell: 1.9m @ 18s
-💨 Wind: 14.0km/h SE (OFFSHORE)
-💨 Gusts: 24.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
-  </programme>
-  <programme start="20261215120000 +0000" stop="20261215180000 +0000" channel="lagide-meo">
-    <title lang="en">⭐⭐ 1.9m @ 18s OFFSHORE</title>
-    <desc lang="en">1.9m swell (AI error)
-
-🌊 Swell: 1.9m @ 18s
-💨 Wind: 14.0km/h SE (OFFSHORE)
-💨 Gusts: 24.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
-  </programme>
-  <programme start="20261215180000 +0000" stop="20261216000000 +0000" channel="ericeira-surfline">
-    <title lang="en">⭐⭐ 2.5m @ 16s OFFSHORE</title>
-    <desc lang="en">2.5m swell (AI error)
-
-🌊 Swell: 2.5m @ 16s
-💨 Wind: 8.0km/h ESE (OFFSHORE)
-💨 Gusts: 17.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
-  </programme>
-  <programme start="20261215180000 +0000" stop="20261216000000 +0000" channel="ericeira-meo">
-    <title lang="en">⭐⭐ 2.5m @ 16s OFFSHORE</title>
-    <desc lang="en">2.5m swell (AI error)
-
-🌊 Swell: 2.5m @ 16s
-💨 Wind: 8.0km/h ESE (OFFSHORE)
-💨 Gusts: 17.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
-  </programme>
-  <programme start="20261215180000 +0000" stop="20261216000000 +0000" channel="supertubos-surfline">
-    <title lang="en">🌊 2.4m @ 16s CROSS</title>
-    <desc lang="en">2.4m swell (AI error)
-
-🌊 Swell: 2.4m @ 16s
-💨 Wind: 10.0km/h SE (CROSS)
-💨 Gusts: 15.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
-  </programme>
-  <programme start="20261215180000 +0000" stop="20261216000000 +0000" channel="supertubos-meo">
-    <title lang="en">🌊 2.4m @ 16s CROSS</title>
-    <desc lang="en">2.4m swell (AI error)
-
-🌊 Swell: 2.4m @ 16s
-💨 Wind: 10.0km/h SE (CROSS)
-💨 Gusts: 15.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
-  </programme>
-  <programme start="20261215180000 +0000" stop="20261216000000 +0000" channel="molheleste-surfline">
-    <title lang="en">⭐⭐ 2.4m @ 16s OFFSHORE</title>
-    <desc lang="en">2.4m swell (AI error)
-
-🌊 Swell: 2.4m @ 16s
-💨 Wind: 10.0km/h SE (OFFSHORE)
-💨 Gusts: 15.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
-  </programme>
-  <programme start="20261215180000 +0000" stop="20261216000000 +0000" channel="molheleste-meo">
-    <title lang="en">⭐⭐ 2.4m @ 16s OFFSHORE</title>
-    <desc lang="en">2.4m swell (AI error)
-
-🌊 Swell: 2.4m @ 16s
-💨 Wind: 10.0km/h SE (OFFSHORE)
-💨 Gusts: 15.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
-  </programme>
-  <programme start="20261215180000 +0000" stop="20261216000000 +0000" channel="baia-meo">
-    <title lang="en">⭐⭐ 2.4m @ 16s OFFSHORE</title>
-    <desc lang="en">2.4m swell (AI error)
-
-🌊 Swell: 2.4m @ 16s
-💨 Wind: 10.0km/h SE (OFFSHORE)
-💨 Gusts: 15.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
-  </programme>
-  <programme start="20261215180000 +0000" stop="20261216000000 +0000" channel="cantinho-surfline">
-    <title lang="en">⭐⭐ 2.4m @ 16s OFFSHORE</title>
-    <desc lang="en">2.4m swell (AI error)
-
-🌊 Swell: 2.4m @ 16s
-💨 Wind: 10.0km/h SE (OFFSHORE)
-💨 Gusts: 15.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
-  </programme>
-  <programme start="20261215180000 +0000" stop="20261216000000 +0000" channel="cantinho-meo">
-    <title lang="en">⭐⭐ 2.4m @ 16s OFFSHORE</title>
-    <desc lang="en">2.4m swell (AI error)
-
-🌊 Swell: 2.4m @ 16s
-💨 Wind: 10.0km/h SE (OFFSHORE)
-💨 Gusts: 15.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
-  </programme>
-  <programme start="20261215180000 +0000" stop="20261216000000 +0000" channel="baleal-surfline">
-    <title lang="en">⭐⭐ 2.4m @ 16s OFFSHORE</title>
-    <desc lang="en">2.4m swell (AI error)
-
-🌊 Swell: 2.4m @ 16s
-💨 Wind: 10.0km/h SE (OFFSHORE)
-💨 Gusts: 15.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
-  </programme>
-  <programme start="20261215180000 +0000" stop="20261216000000 +0000" channel="lagide-surfline">
-    <title lang="en">⭐⭐ 2.4m @ 16s OFFSHORE</title>
-    <desc lang="en">2.4m swell (AI error)
-
-🌊 Swell: 2.4m @ 16s
-💨 Wind: 10.0km/h SE (OFFSHORE)
-💨 Gusts: 15.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
-  </programme>
-  <programme start="20261215180000 +0000" stop="20261216000000 +0000" channel="lagide-meo">
-    <title lang="en">⭐⭐ 2.4m @ 16s OFFSHORE</title>
-    <desc lang="en">2.4m swell (AI error)
-
-🌊 Swell: 2.4m @ 16s
-💨 Wind: 10.0km/h SE (OFFSHORE)
-💨 Gusts: 15.0km/h
-🌊 Wind waves: 0.1m
-
-📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
-    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
-  </programme>
   <programme start="20261216000000 +0000" stop="20261216060000 +0000" channel="ericeira-surfline">
-    <title lang="en">🌊 2.6m @ 15s CROSS</title>
-    <desc lang="en">2.6m swell (AI error)
+    <title lang="en">🌊 2.7m @ 15s CROSS</title>
+    <desc lang="en">2.7m swell (AI error)
 
-🌊 Swell: 2.6m @ 15s
-💨 Wind: 9.0km/h SE (CROSS)
-💨 Gusts: 23.0km/h
-🌊 Wind waves: 0.2m
+🌊 Swell: 2.7m @ 15s
+💨 Wind: 10.0km/h SE (CROSS)
+💨 Gusts: 20.0km/h
+🌊 Wind waves: 0.4m
 
 📋 Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
   </programme>
   <programme start="20261216000000 +0000" stop="20261216060000 +0000" channel="ericeira-meo">
-    <title lang="en">🌊 2.6m @ 15s CROSS</title>
-    <desc lang="en">2.6m swell (AI error)
+    <title lang="en">🌊 2.7m @ 15s CROSS</title>
+    <desc lang="en">2.7m swell (AI error)
 
-🌊 Swell: 2.6m @ 15s
-💨 Wind: 9.0km/h SE (CROSS)
-💨 Gusts: 23.0km/h
-🌊 Wind waves: 0.2m
+🌊 Swell: 2.7m @ 15s
+💨 Wind: 10.0km/h SE (CROSS)
+💨 Gusts: 20.0km/h
+🌊 Wind waves: 0.4m
 
 📋 Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
   </programme>
   <programme start="20261216000000 +0000" stop="20261216060000 +0000" channel="supertubos-surfline">
-    <title lang="en">🌊 2.4m @ 15s CROSS</title>
-    <desc lang="en">2.4m swell (AI error)
+    <title lang="en">🌊 2.5m @ 15s CROSS</title>
+    <desc lang="en">2.5m swell (AI error)
 
-🌊 Swell: 2.4m @ 15s
+🌊 Swell: 2.5m @ 15s
 💨 Wind: 13.0km/h SE (CROSS)
 💨 Gusts: 22.0km/h
 🌊 Wind waves: 0.2m
@@ -637,10 +85,10 @@
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
   </programme>
   <programme start="20261216000000 +0000" stop="20261216060000 +0000" channel="supertubos-meo">
-    <title lang="en">🌊 2.4m @ 15s CROSS</title>
-    <desc lang="en">2.4m swell (AI error)
+    <title lang="en">🌊 2.5m @ 15s CROSS</title>
+    <desc lang="en">2.5m swell (AI error)
 
-🌊 Swell: 2.4m @ 15s
+🌊 Swell: 2.5m @ 15s
 💨 Wind: 13.0km/h SE (CROSS)
 💨 Gusts: 22.0km/h
 🌊 Wind waves: 0.2m
@@ -649,10 +97,10 @@
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
   </programme>
   <programme start="20261216000000 +0000" stop="20261216060000 +0000" channel="molheleste-surfline">
-    <title lang="en">🌊 2.4m @ 15s CROSS</title>
-    <desc lang="en">2.4m swell (AI error)
+    <title lang="en">🌊 2.5m @ 15s CROSS</title>
+    <desc lang="en">2.5m swell (AI error)
 
-🌊 Swell: 2.4m @ 15s
+🌊 Swell: 2.5m @ 15s
 💨 Wind: 13.0km/h SE (CROSS)
 💨 Gusts: 22.0km/h
 🌊 Wind waves: 0.2m
@@ -661,10 +109,10 @@
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
   </programme>
   <programme start="20261216000000 +0000" stop="20261216060000 +0000" channel="molheleste-meo">
-    <title lang="en">🌊 2.4m @ 15s CROSS</title>
-    <desc lang="en">2.4m swell (AI error)
+    <title lang="en">🌊 2.5m @ 15s CROSS</title>
+    <desc lang="en">2.5m swell (AI error)
 
-🌊 Swell: 2.4m @ 15s
+🌊 Swell: 2.5m @ 15s
 💨 Wind: 13.0km/h SE (CROSS)
 💨 Gusts: 22.0km/h
 🌊 Wind waves: 0.2m
@@ -673,10 +121,10 @@
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
   </programme>
   <programme start="20261216000000 +0000" stop="20261216060000 +0000" channel="baia-meo">
-    <title lang="en">⭐⭐ 2.4m @ 15s OFFSHORE</title>
-    <desc lang="en">2.4m swell (AI error)
+    <title lang="en">⭐⭐ 2.5m @ 15s OFFSHORE</title>
+    <desc lang="en">2.5m swell (AI error)
 
-🌊 Swell: 2.4m @ 15s
+🌊 Swell: 2.5m @ 15s
 💨 Wind: 13.0km/h SE (OFFSHORE)
 💨 Gusts: 22.0km/h
 🌊 Wind waves: 0.2m
@@ -685,10 +133,10 @@
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
   </programme>
   <programme start="20261216000000 +0000" stop="20261216060000 +0000" channel="cantinho-surfline">
-    <title lang="en">⭐⭐ 2.4m @ 15s OFFSHORE</title>
-    <desc lang="en">2.4m swell (AI error)
+    <title lang="en">⭐⭐ 2.5m @ 15s OFFSHORE</title>
+    <desc lang="en">2.5m swell (AI error)
 
-🌊 Swell: 2.4m @ 15s
+🌊 Swell: 2.5m @ 15s
 💨 Wind: 13.0km/h SE (OFFSHORE)
 💨 Gusts: 22.0km/h
 🌊 Wind waves: 0.2m
@@ -697,10 +145,10 @@
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
   </programme>
   <programme start="20261216000000 +0000" stop="20261216060000 +0000" channel="cantinho-meo">
-    <title lang="en">⭐⭐ 2.4m @ 15s OFFSHORE</title>
-    <desc lang="en">2.4m swell (AI error)
+    <title lang="en">⭐⭐ 2.5m @ 15s OFFSHORE</title>
+    <desc lang="en">2.5m swell (AI error)
 
-🌊 Swell: 2.4m @ 15s
+🌊 Swell: 2.5m @ 15s
 💨 Wind: 13.0km/h SE (OFFSHORE)
 💨 Gusts: 22.0km/h
 🌊 Wind waves: 0.2m
@@ -709,10 +157,10 @@
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
   </programme>
   <programme start="20261216000000 +0000" stop="20261216060000 +0000" channel="baleal-surfline">
-    <title lang="en">⭐⭐ 2.4m @ 15s OFFSHORE</title>
-    <desc lang="en">2.4m swell (AI error)
+    <title lang="en">⭐⭐ 2.5m @ 15s OFFSHORE</title>
+    <desc lang="en">2.5m swell (AI error)
 
-🌊 Swell: 2.4m @ 15s
+🌊 Swell: 2.5m @ 15s
 💨 Wind: 13.0km/h SE (OFFSHORE)
 💨 Gusts: 22.0km/h
 🌊 Wind waves: 0.2m
@@ -721,10 +169,10 @@
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
   </programme>
   <programme start="20261216000000 +0000" stop="20261216060000 +0000" channel="lagide-surfline">
-    <title lang="en">⭐⭐ 2.4m @ 15s OFFSHORE</title>
-    <desc lang="en">2.4m swell (AI error)
+    <title lang="en">⭐⭐ 2.5m @ 15s OFFSHORE</title>
+    <desc lang="en">2.5m swell (AI error)
 
-🌊 Swell: 2.4m @ 15s
+🌊 Swell: 2.5m @ 15s
 💨 Wind: 13.0km/h SE (OFFSHORE)
 💨 Gusts: 22.0km/h
 🌊 Wind waves: 0.2m
@@ -733,10 +181,10 @@
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
   </programme>
   <programme start="20261216000000 +0000" stop="20261216060000 +0000" channel="lagide-meo">
-    <title lang="en">⭐⭐ 2.4m @ 15s OFFSHORE</title>
-    <desc lang="en">2.4m swell (AI error)
+    <title lang="en">⭐⭐ 2.5m @ 15s OFFSHORE</title>
+    <desc lang="en">2.5m swell (AI error)
 
-🌊 Swell: 2.4m @ 15s
+🌊 Swell: 2.5m @ 15s
 💨 Wind: 13.0km/h SE (OFFSHORE)
 💨 Gusts: 22.0km/h
 🌊 Wind waves: 0.2m
@@ -745,289 +193,289 @@
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
   </programme>
   <programme start="20261216060000 +0000" stop="20261216120000 +0000" channel="ericeira-surfline">
-    <title lang="en">🌊 2.5m @ 15s CROSS</title>
-    <desc lang="en">2.5m swell (AI error)
+    <title lang="en">🌊 2.4m @ 15s CROSS</title>
+    <desc lang="en">2.4m swell (AI error)
 
-🌊 Swell: 2.5m @ 15s
-💨 Wind: 13.0km/h SSE (CROSS)
-💨 Gusts: 27.0km/h
-🌊 Wind waves: 0.3m
+🌊 Swell: 2.4m @ 15s
+💨 Wind: 11.0km/h SSE (CROSS)
+💨 Gusts: 23.0km/h
+🌊 Wind waves: 0.5m
 
 📋 Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
   </programme>
   <programme start="20261216060000 +0000" stop="20261216120000 +0000" channel="ericeira-meo">
-    <title lang="en">🌊 2.5m @ 15s CROSS</title>
-    <desc lang="en">2.5m swell (AI error)
+    <title lang="en">🌊 2.4m @ 15s CROSS</title>
+    <desc lang="en">2.4m swell (AI error)
 
-🌊 Swell: 2.5m @ 15s
-💨 Wind: 13.0km/h SSE (CROSS)
-💨 Gusts: 27.0km/h
-🌊 Wind waves: 0.3m
+🌊 Swell: 2.4m @ 15s
+💨 Wind: 11.0km/h SSE (CROSS)
+💨 Gusts: 23.0km/h
+🌊 Wind waves: 0.5m
 
 📋 Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
   </programme>
   <programme start="20261216060000 +0000" stop="20261216120000 +0000" channel="supertubos-surfline">
-    <title lang="en">🌊 2.3m @ 15s CROSS</title>
-    <desc lang="en">2.3m swell (AI error)
+    <title lang="en">🌊 2.2m @ 15s CROSS</title>
+    <desc lang="en">2.2m swell (AI error)
 
-🌊 Swell: 2.3m @ 15s
-💨 Wind: 17.0km/h SE (CROSS)
-💨 Gusts: 27.0km/h
-🌊 Wind waves: 0.2m
+🌊 Swell: 2.2m @ 15s
+💨 Wind: 15.0km/h SE (CROSS)
+💨 Gusts: 24.0km/h
+🌊 Wind waves: 0.4m
 
 📋 Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
   </programme>
   <programme start="20261216060000 +0000" stop="20261216120000 +0000" channel="supertubos-meo">
-    <title lang="en">🌊 2.3m @ 15s CROSS</title>
-    <desc lang="en">2.3m swell (AI error)
+    <title lang="en">🌊 2.2m @ 15s CROSS</title>
+    <desc lang="en">2.2m swell (AI error)
 
-🌊 Swell: 2.3m @ 15s
-💨 Wind: 17.0km/h SE (CROSS)
-💨 Gusts: 27.0km/h
-🌊 Wind waves: 0.2m
+🌊 Swell: 2.2m @ 15s
+💨 Wind: 15.0km/h SE (CROSS)
+💨 Gusts: 24.0km/h
+🌊 Wind waves: 0.4m
 
 📋 Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
   </programme>
   <programme start="20261216060000 +0000" stop="20261216120000 +0000" channel="molheleste-surfline">
-    <title lang="en">🌊 2.3m @ 15s CROSS</title>
-    <desc lang="en">2.3m swell (AI error)
+    <title lang="en">🌊 2.2m @ 15s CROSS</title>
+    <desc lang="en">2.2m swell (AI error)
 
-🌊 Swell: 2.3m @ 15s
-💨 Wind: 17.0km/h SE (CROSS)
-💨 Gusts: 27.0km/h
-🌊 Wind waves: 0.2m
+🌊 Swell: 2.2m @ 15s
+💨 Wind: 15.0km/h SE (CROSS)
+💨 Gusts: 24.0km/h
+🌊 Wind waves: 0.4m
 
 📋 Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
   </programme>
   <programme start="20261216060000 +0000" stop="20261216120000 +0000" channel="molheleste-meo">
-    <title lang="en">🌊 2.3m @ 15s CROSS</title>
-    <desc lang="en">2.3m swell (AI error)
+    <title lang="en">🌊 2.2m @ 15s CROSS</title>
+    <desc lang="en">2.2m swell (AI error)
 
-🌊 Swell: 2.3m @ 15s
-💨 Wind: 17.0km/h SE (CROSS)
-💨 Gusts: 27.0km/h
-🌊 Wind waves: 0.2m
+🌊 Swell: 2.2m @ 15s
+💨 Wind: 15.0km/h SE (CROSS)
+💨 Gusts: 24.0km/h
+🌊 Wind waves: 0.4m
 
 📋 Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
   </programme>
   <programme start="20261216060000 +0000" stop="20261216120000 +0000" channel="baia-meo">
-    <title lang="en">⭐⭐ 2.3m @ 15s OFFSHORE</title>
-    <desc lang="en">2.3m swell (AI error)
+    <title lang="en">⭐⭐ 2.2m @ 15s OFFSHORE</title>
+    <desc lang="en">2.2m swell (AI error)
 
-🌊 Swell: 2.3m @ 15s
-💨 Wind: 17.0km/h SE (OFFSHORE)
-💨 Gusts: 27.0km/h
-🌊 Wind waves: 0.2m
+🌊 Swell: 2.2m @ 15s
+💨 Wind: 15.0km/h SE (OFFSHORE)
+💨 Gusts: 24.0km/h
+🌊 Wind waves: 0.4m
 
 📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
   </programme>
   <programme start="20261216060000 +0000" stop="20261216120000 +0000" channel="cantinho-surfline">
-    <title lang="en">⭐⭐ 2.3m @ 15s OFFSHORE</title>
-    <desc lang="en">2.3m swell (AI error)
+    <title lang="en">⭐⭐ 2.2m @ 15s OFFSHORE</title>
+    <desc lang="en">2.2m swell (AI error)
 
-🌊 Swell: 2.3m @ 15s
-💨 Wind: 17.0km/h SE (OFFSHORE)
-💨 Gusts: 27.0km/h
-🌊 Wind waves: 0.2m
+🌊 Swell: 2.2m @ 15s
+💨 Wind: 15.0km/h SE (OFFSHORE)
+💨 Gusts: 24.0km/h
+🌊 Wind waves: 0.4m
 
 📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
   </programme>
   <programme start="20261216060000 +0000" stop="20261216120000 +0000" channel="cantinho-meo">
-    <title lang="en">⭐⭐ 2.3m @ 15s OFFSHORE</title>
-    <desc lang="en">2.3m swell (AI error)
+    <title lang="en">⭐⭐ 2.2m @ 15s OFFSHORE</title>
+    <desc lang="en">2.2m swell (AI error)
 
-🌊 Swell: 2.3m @ 15s
-💨 Wind: 17.0km/h SE (OFFSHORE)
-💨 Gusts: 27.0km/h
-🌊 Wind waves: 0.2m
+🌊 Swell: 2.2m @ 15s
+💨 Wind: 15.0km/h SE (OFFSHORE)
+💨 Gusts: 24.0km/h
+🌊 Wind waves: 0.4m
 
 📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
   </programme>
   <programme start="20261216060000 +0000" stop="20261216120000 +0000" channel="baleal-surfline">
-    <title lang="en">⭐⭐ 2.3m @ 15s OFFSHORE</title>
-    <desc lang="en">2.3m swell (AI error)
+    <title lang="en">⭐⭐ 2.2m @ 15s OFFSHORE</title>
+    <desc lang="en">2.2m swell (AI error)
 
-🌊 Swell: 2.3m @ 15s
-💨 Wind: 17.0km/h SE (OFFSHORE)
-💨 Gusts: 27.0km/h
-🌊 Wind waves: 0.2m
+🌊 Swell: 2.2m @ 15s
+💨 Wind: 15.0km/h SE (OFFSHORE)
+💨 Gusts: 24.0km/h
+🌊 Wind waves: 0.4m
 
 📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
   </programme>
   <programme start="20261216060000 +0000" stop="20261216120000 +0000" channel="lagide-surfline">
-    <title lang="en">⭐⭐ 2.3m @ 15s OFFSHORE</title>
-    <desc lang="en">2.3m swell (AI error)
+    <title lang="en">⭐⭐ 2.2m @ 15s OFFSHORE</title>
+    <desc lang="en">2.2m swell (AI error)
 
-🌊 Swell: 2.3m @ 15s
-💨 Wind: 17.0km/h SE (OFFSHORE)
-💨 Gusts: 27.0km/h
-🌊 Wind waves: 0.2m
+🌊 Swell: 2.2m @ 15s
+💨 Wind: 15.0km/h SE (OFFSHORE)
+💨 Gusts: 24.0km/h
+🌊 Wind waves: 0.4m
 
 📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
   </programme>
   <programme start="20261216060000 +0000" stop="20261216120000 +0000" channel="lagide-meo">
-    <title lang="en">⭐⭐ 2.3m @ 15s OFFSHORE</title>
-    <desc lang="en">2.3m swell (AI error)
+    <title lang="en">⭐⭐ 2.2m @ 15s OFFSHORE</title>
+    <desc lang="en">2.2m swell (AI error)
 
-🌊 Swell: 2.3m @ 15s
-💨 Wind: 17.0km/h SE (OFFSHORE)
-💨 Gusts: 27.0km/h
-🌊 Wind waves: 0.2m
+🌊 Swell: 2.2m @ 15s
+💨 Wind: 15.0km/h SE (OFFSHORE)
+💨 Gusts: 24.0km/h
+🌊 Wind waves: 0.4m
 
 📋 Clean conditions with offshore wind • Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
   </programme>
   <programme start="20261216120000 +0000" stop="20261216180000 +0000" channel="ericeira-surfline">
-    <title lang="en">💨 2.5m @ 15s ONSHORE</title>
-    <desc lang="en">2.5m swell (AI error)
+    <title lang="en">🌊 2.1m @ 15s ONSHORE</title>
+    <desc lang="en">2.1m swell (AI error)
 
-🌊 Swell: 2.5m @ 15s
-💨 Wind: 22.0km/h SW (ONSHORE)
-💨 Gusts: 46.0km/h
-🌊 Wind waves: 0.6m
+🌊 Swell: 2.1m @ 15s
+💨 Wind: 18.0km/h SW (ONSHORE)
+💨 Gusts: 42.0km/h
+🌊 Wind waves: 1.1m
 
-📋 Onshore wind making it messy • Long period - powerful waves</desc>
+📋 Long period - powerful waves • Significant wind chop</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
   </programme>
   <programme start="20261216120000 +0000" stop="20261216180000 +0000" channel="ericeira-meo">
-    <title lang="en">💨 2.5m @ 15s ONSHORE</title>
-    <desc lang="en">2.5m swell (AI error)
+    <title lang="en">🌊 2.1m @ 15s ONSHORE</title>
+    <desc lang="en">2.1m swell (AI error)
 
-🌊 Swell: 2.5m @ 15s
-💨 Wind: 22.0km/h SW (ONSHORE)
-💨 Gusts: 46.0km/h
-🌊 Wind waves: 0.6m
+🌊 Swell: 2.1m @ 15s
+💨 Wind: 18.0km/h SW (ONSHORE)
+💨 Gusts: 42.0km/h
+🌊 Wind waves: 1.1m
 
-📋 Onshore wind making it messy • Long period - powerful waves</desc>
+📋 Long period - powerful waves • Significant wind chop</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
   </programme>
   <programme start="20261216120000 +0000" stop="20261216180000 +0000" channel="supertubos-surfline">
-    <title lang="en">💨 2.4m @ 15s ONSHORE</title>
-    <desc lang="en">2.4m swell (AI error)
+    <title lang="en">💨 2.1m @ 15s ONSHORE</title>
+    <desc lang="en">2.1m swell (AI error)
 
-🌊 Swell: 2.4m @ 15s
-💨 Wind: 27.0km/h WSW (ONSHORE)
-💨 Gusts: 43.0km/h
-🌊 Wind waves: 0.7m
+🌊 Swell: 2.1m @ 15s
+💨 Wind: 21.0km/h SW (ONSHORE)
+💨 Gusts: 37.0km/h
+🌊 Wind waves: 1.0m
 
 📋 Onshore wind making it messy • Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
   </programme>
   <programme start="20261216120000 +0000" stop="20261216180000 +0000" channel="supertubos-meo">
-    <title lang="en">💨 2.4m @ 15s ONSHORE</title>
-    <desc lang="en">2.4m swell (AI error)
+    <title lang="en">💨 2.1m @ 15s ONSHORE</title>
+    <desc lang="en">2.1m swell (AI error)
 
-🌊 Swell: 2.4m @ 15s
-💨 Wind: 27.0km/h WSW (ONSHORE)
-💨 Gusts: 43.0km/h
-🌊 Wind waves: 0.7m
+🌊 Swell: 2.1m @ 15s
+💨 Wind: 21.0km/h SW (ONSHORE)
+💨 Gusts: 37.0km/h
+🌊 Wind waves: 1.0m
 
 📋 Onshore wind making it messy • Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
   </programme>
   <programme start="20261216120000 +0000" stop="20261216180000 +0000" channel="molheleste-surfline">
-    <title lang="en">💨 2.4m @ 15s ONSHORE</title>
-    <desc lang="en">2.4m swell (AI error)
+    <title lang="en">💨 2.1m @ 15s ONSHORE</title>
+    <desc lang="en">2.1m swell (AI error)
 
-🌊 Swell: 2.4m @ 15s
-💨 Wind: 27.0km/h WSW (ONSHORE)
-💨 Gusts: 43.0km/h
-🌊 Wind waves: 0.7m
+🌊 Swell: 2.1m @ 15s
+💨 Wind: 21.0km/h SW (ONSHORE)
+💨 Gusts: 37.0km/h
+🌊 Wind waves: 1.0m
 
 📋 Onshore wind making it messy • Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
   </programme>
   <programme start="20261216120000 +0000" stop="20261216180000 +0000" channel="molheleste-meo">
-    <title lang="en">💨 2.4m @ 15s ONSHORE</title>
-    <desc lang="en">2.4m swell (AI error)
+    <title lang="en">💨 2.1m @ 15s ONSHORE</title>
+    <desc lang="en">2.1m swell (AI error)
 
-🌊 Swell: 2.4m @ 15s
-💨 Wind: 27.0km/h WSW (ONSHORE)
-💨 Gusts: 43.0km/h
-🌊 Wind waves: 0.7m
+🌊 Swell: 2.1m @ 15s
+💨 Wind: 21.0km/h SW (ONSHORE)
+💨 Gusts: 37.0km/h
+🌊 Wind waves: 1.0m
 
 📋 Onshore wind making it messy • Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
   </programme>
   <programme start="20261216120000 +0000" stop="20261216180000 +0000" channel="baia-meo">
-    <title lang="en">🌊 2.4m @ 15s CROSS</title>
-    <desc lang="en">2.4m swell (AI error)
+    <title lang="en">🌊 2.1m @ 15s CROSS</title>
+    <desc lang="en">2.1m swell (AI error)
 
-🌊 Swell: 2.4m @ 15s
-💨 Wind: 27.0km/h WSW (CROSS)
-💨 Gusts: 43.0km/h
-🌊 Wind waves: 0.7m
+🌊 Swell: 2.1m @ 15s
+💨 Wind: 21.0km/h SW (CROSS)
+💨 Gusts: 37.0km/h
+🌊 Wind waves: 1.0m
 
 📋 Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
   </programme>
   <programme start="20261216120000 +0000" stop="20261216180000 +0000" channel="cantinho-surfline">
-    <title lang="en">🌊 2.4m @ 15s CROSS</title>
-    <desc lang="en">2.4m swell (AI error)
+    <title lang="en">🌊 2.1m @ 15s CROSS</title>
+    <desc lang="en">2.1m swell (AI error)
 
-🌊 Swell: 2.4m @ 15s
-💨 Wind: 27.0km/h WSW (CROSS)
-💨 Gusts: 43.0km/h
-🌊 Wind waves: 0.7m
+🌊 Swell: 2.1m @ 15s
+💨 Wind: 21.0km/h SW (CROSS)
+💨 Gusts: 37.0km/h
+🌊 Wind waves: 1.0m
 
 📋 Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
   </programme>
   <programme start="20261216120000 +0000" stop="20261216180000 +0000" channel="cantinho-meo">
-    <title lang="en">🌊 2.4m @ 15s CROSS</title>
-    <desc lang="en">2.4m swell (AI error)
+    <title lang="en">🌊 2.1m @ 15s CROSS</title>
+    <desc lang="en">2.1m swell (AI error)
 
-🌊 Swell: 2.4m @ 15s
-💨 Wind: 27.0km/h WSW (CROSS)
-💨 Gusts: 43.0km/h
-🌊 Wind waves: 0.7m
+🌊 Swell: 2.1m @ 15s
+💨 Wind: 21.0km/h SW (CROSS)
+💨 Gusts: 37.0km/h
+🌊 Wind waves: 1.0m
 
 📋 Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
   </programme>
   <programme start="20261216120000 +0000" stop="20261216180000 +0000" channel="baleal-surfline">
-    <title lang="en">🌊 2.4m @ 15s CROSS</title>
-    <desc lang="en">2.4m swell (AI error)
+    <title lang="en">🌊 2.1m @ 15s CROSS</title>
+    <desc lang="en">2.1m swell (AI error)
 
-🌊 Swell: 2.4m @ 15s
-💨 Wind: 27.0km/h WSW (CROSS)
-💨 Gusts: 43.0km/h
-🌊 Wind waves: 0.7m
+🌊 Swell: 2.1m @ 15s
+💨 Wind: 21.0km/h SW (CROSS)
+💨 Gusts: 37.0km/h
+🌊 Wind waves: 1.0m
 
 📋 Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
   </programme>
   <programme start="20261216120000 +0000" stop="20261216180000 +0000" channel="lagide-surfline">
-    <title lang="en">🌊 2.4m @ 15s CROSS</title>
-    <desc lang="en">2.4m swell (AI error)
+    <title lang="en">🌊 2.1m @ 15s CROSS</title>
+    <desc lang="en">2.1m swell (AI error)
 
-🌊 Swell: 2.4m @ 15s
-💨 Wind: 27.0km/h WSW (CROSS)
-💨 Gusts: 43.0km/h
-🌊 Wind waves: 0.7m
+🌊 Swell: 2.1m @ 15s
+💨 Wind: 21.0km/h SW (CROSS)
+💨 Gusts: 37.0km/h
+🌊 Wind waves: 1.0m
 
 📋 Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
   </programme>
   <programme start="20261216120000 +0000" stop="20261216180000 +0000" channel="lagide-meo">
-    <title lang="en">🌊 2.4m @ 15s CROSS</title>
-    <desc lang="en">2.4m swell (AI error)
+    <title lang="en">🌊 2.1m @ 15s CROSS</title>
+    <desc lang="en">2.1m swell (AI error)
 
-🌊 Swell: 2.4m @ 15s
-💨 Wind: 27.0km/h WSW (CROSS)
-💨 Gusts: 43.0km/h
-🌊 Wind waves: 0.7m
+🌊 Swell: 2.1m @ 15s
+💨 Wind: 21.0km/h SW (CROSS)
+💨 Gusts: 37.0km/h
+🌊 Wind waves: 1.0m
 
 📋 Long period - powerful waves</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
@@ -1037,9 +485,9 @@
     <desc lang="en">2.7m swell (AI error)
 
 🌊 Swell: 2.7m @ 14s
-💨 Wind: 13.0km/h NW (CROSS)
-💨 Gusts: 31.0km/h
-🌊 Wind waves: 0.6m</desc>
+💨 Wind: 14.0km/h NNW (CROSS)
+💨 Gusts: 30.0km/h
+🌊 Wind waves: 0.4m</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
   </programme>
   <programme start="20261216180000 +0000" stop="20261217000000 +0000" channel="ericeira-meo">
@@ -1047,9 +495,9 @@
     <desc lang="en">2.7m swell (AI error)
 
 🌊 Swell: 2.7m @ 14s
-💨 Wind: 13.0km/h NW (CROSS)
-💨 Gusts: 31.0km/h
-🌊 Wind waves: 0.6m</desc>
+💨 Wind: 14.0km/h NNW (CROSS)
+💨 Gusts: 30.0km/h
+🌊 Wind waves: 0.4m</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
   </programme>
   <programme start="20261216180000 +0000" stop="20261217000000 +0000" channel="supertubos-surfline">
@@ -1057,9 +505,9 @@
     <desc lang="en">2.6m swell (AI error)
 
 🌊 Swell: 2.6m @ 14s
-💨 Wind: 18.0km/h NNW (CROSS)
-💨 Gusts: 29.0km/h
-🌊 Wind waves: 0.6m</desc>
+💨 Wind: 17.0km/h NNW (CROSS)
+💨 Gusts: 28.0km/h
+🌊 Wind waves: 0.4m</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
   </programme>
   <programme start="20261216180000 +0000" stop="20261217000000 +0000" channel="supertubos-meo">
@@ -1067,9 +515,9 @@
     <desc lang="en">2.6m swell (AI error)
 
 🌊 Swell: 2.6m @ 14s
-💨 Wind: 18.0km/h NNW (CROSS)
-💨 Gusts: 29.0km/h
-🌊 Wind waves: 0.6m</desc>
+💨 Wind: 17.0km/h NNW (CROSS)
+💨 Gusts: 28.0km/h
+🌊 Wind waves: 0.4m</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
   </programme>
   <programme start="20261216180000 +0000" stop="20261217000000 +0000" channel="molheleste-surfline">
@@ -1077,9 +525,9 @@
     <desc lang="en">2.6m swell (AI error)
 
 🌊 Swell: 2.6m @ 14s
-💨 Wind: 18.0km/h NNW (CROSS)
-💨 Gusts: 29.0km/h
-🌊 Wind waves: 0.6m</desc>
+💨 Wind: 17.0km/h NNW (CROSS)
+💨 Gusts: 28.0km/h
+🌊 Wind waves: 0.4m</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
   </programme>
   <programme start="20261216180000 +0000" stop="20261217000000 +0000" channel="molheleste-meo">
@@ -1087,9 +535,9 @@
     <desc lang="en">2.6m swell (AI error)
 
 🌊 Swell: 2.6m @ 14s
-💨 Wind: 18.0km/h NNW (CROSS)
-💨 Gusts: 29.0km/h
-🌊 Wind waves: 0.6m</desc>
+💨 Wind: 17.0km/h NNW (CROSS)
+💨 Gusts: 28.0km/h
+🌊 Wind waves: 0.4m</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
   </programme>
   <programme start="20261216180000 +0000" stop="20261217000000 +0000" channel="baia-meo">
@@ -1097,9 +545,9 @@
     <desc lang="en">2.6m swell (AI error)
 
 🌊 Swell: 2.6m @ 14s
-💨 Wind: 18.0km/h NNW (ONSHORE)
-💨 Gusts: 29.0km/h
-🌊 Wind waves: 0.6m</desc>
+💨 Wind: 17.0km/h NNW (ONSHORE)
+💨 Gusts: 28.0km/h
+🌊 Wind waves: 0.4m</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
   </programme>
   <programme start="20261216180000 +0000" stop="20261217000000 +0000" channel="cantinho-surfline">
@@ -1107,9 +555,9 @@
     <desc lang="en">2.6m swell (AI error)
 
 🌊 Swell: 2.6m @ 14s
-💨 Wind: 18.0km/h NNW (ONSHORE)
-💨 Gusts: 29.0km/h
-🌊 Wind waves: 0.6m</desc>
+💨 Wind: 17.0km/h NNW (ONSHORE)
+💨 Gusts: 28.0km/h
+🌊 Wind waves: 0.4m</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
   </programme>
   <programme start="20261216180000 +0000" stop="20261217000000 +0000" channel="cantinho-meo">
@@ -1117,9 +565,9 @@
     <desc lang="en">2.6m swell (AI error)
 
 🌊 Swell: 2.6m @ 14s
-💨 Wind: 18.0km/h NNW (ONSHORE)
-💨 Gusts: 29.0km/h
-🌊 Wind waves: 0.6m</desc>
+💨 Wind: 17.0km/h NNW (ONSHORE)
+💨 Gusts: 28.0km/h
+🌊 Wind waves: 0.4m</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
   </programme>
   <programme start="20261216180000 +0000" stop="20261217000000 +0000" channel="baleal-surfline">
@@ -1127,9 +575,9 @@
     <desc lang="en">2.6m swell (AI error)
 
 🌊 Swell: 2.6m @ 14s
-💨 Wind: 18.0km/h NNW (ONSHORE)
-💨 Gusts: 29.0km/h
-🌊 Wind waves: 0.6m</desc>
+💨 Wind: 17.0km/h NNW (ONSHORE)
+💨 Gusts: 28.0km/h
+🌊 Wind waves: 0.4m</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
   </programme>
   <programme start="20261216180000 +0000" stop="20261217000000 +0000" channel="lagide-surfline">
@@ -1137,9 +585,9 @@
     <desc lang="en">2.6m swell (AI error)
 
 🌊 Swell: 2.6m @ 14s
-💨 Wind: 18.0km/h NNW (ONSHORE)
-💨 Gusts: 29.0km/h
-🌊 Wind waves: 0.6m</desc>
+💨 Wind: 17.0km/h NNW (ONSHORE)
+💨 Gusts: 28.0km/h
+🌊 Wind waves: 0.4m</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
   </programme>
   <programme start="20261216180000 +0000" stop="20261217000000 +0000" channel="lagide-meo">
@@ -1147,9 +595,513 @@
     <desc lang="en">2.6m swell (AI error)
 
 🌊 Swell: 2.6m @ 14s
-💨 Wind: 18.0km/h NNW (ONSHORE)
-💨 Gusts: 29.0km/h
-🌊 Wind waves: 0.6m</desc>
+💨 Wind: 17.0km/h NNW (ONSHORE)
+💨 Gusts: 28.0km/h
+🌊 Wind waves: 0.4m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217060000 +0000" channel="ericeira-surfline">
+    <title lang="en">🌊 2.7m @ 14s CROSS</title>
+    <desc lang="en">2.7m swell (AI error)
+
+🌊 Swell: 2.7m @ 14s
+💨 Wind: 6.0km/h NW (CROSS)
+💨 Gusts: 15.0km/h
+🌊 Wind waves: 0.1m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217060000 +0000" channel="ericeira-meo">
+    <title lang="en">🌊 2.7m @ 14s CROSS</title>
+    <desc lang="en">2.7m swell (AI error)
+
+🌊 Swell: 2.7m @ 14s
+💨 Wind: 6.0km/h NW (CROSS)
+💨 Gusts: 15.0km/h
+🌊 Wind waves: 0.1m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217060000 +0000" channel="supertubos-surfline">
+    <title lang="en">🌊 2.5m @ 14s CROSS</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 12.0km/h NW (CROSS)
+💨 Gusts: 19.0km/h
+🌊 Wind waves: 0.1m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217060000 +0000" channel="supertubos-meo">
+    <title lang="en">🌊 2.5m @ 14s CROSS</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 12.0km/h NW (CROSS)
+💨 Gusts: 19.0km/h
+🌊 Wind waves: 0.1m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217060000 +0000" channel="molheleste-surfline">
+    <title lang="en">🌊 2.5m @ 14s CROSS</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 12.0km/h NW (CROSS)
+💨 Gusts: 19.0km/h
+🌊 Wind waves: 0.1m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217060000 +0000" channel="molheleste-meo">
+    <title lang="en">🌊 2.5m @ 14s CROSS</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 12.0km/h NW (CROSS)
+💨 Gusts: 19.0km/h
+🌊 Wind waves: 0.1m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217060000 +0000" channel="baia-meo">
+    <title lang="en">🌊 2.5m @ 14s ONSHORE</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 12.0km/h NW (ONSHORE)
+💨 Gusts: 19.0km/h
+🌊 Wind waves: 0.1m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217060000 +0000" channel="cantinho-surfline">
+    <title lang="en">🌊 2.5m @ 14s ONSHORE</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 12.0km/h NW (ONSHORE)
+💨 Gusts: 19.0km/h
+🌊 Wind waves: 0.1m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217060000 +0000" channel="cantinho-meo">
+    <title lang="en">🌊 2.5m @ 14s ONSHORE</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 12.0km/h NW (ONSHORE)
+💨 Gusts: 19.0km/h
+🌊 Wind waves: 0.1m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217060000 +0000" channel="baleal-surfline">
+    <title lang="en">🌊 2.5m @ 14s ONSHORE</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 12.0km/h NW (ONSHORE)
+💨 Gusts: 19.0km/h
+🌊 Wind waves: 0.1m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217060000 +0000" channel="lagide-surfline">
+    <title lang="en">🌊 2.5m @ 14s ONSHORE</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 12.0km/h NW (ONSHORE)
+💨 Gusts: 19.0km/h
+🌊 Wind waves: 0.1m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217060000 +0000" channel="lagide-meo">
+    <title lang="en">🌊 2.5m @ 14s ONSHORE</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 12.0km/h NW (ONSHORE)
+💨 Gusts: 19.0km/h
+🌊 Wind waves: 0.1m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217120000 +0000" channel="ericeira-surfline">
+    <title lang="en">🌊 2.6m @ 14s ONSHORE</title>
+    <desc lang="en">2.6m swell (AI error)
+
+🌊 Swell: 2.6m @ 14s
+💨 Wind: 3.0km/h WSW (ONSHORE)
+💨 Gusts: 9.0km/h
+🌊 Wind waves: 0.2m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217120000 +0000" channel="ericeira-meo">
+    <title lang="en">🌊 2.6m @ 14s ONSHORE</title>
+    <desc lang="en">2.6m swell (AI error)
+
+🌊 Swell: 2.6m @ 14s
+💨 Wind: 3.0km/h WSW (ONSHORE)
+💨 Gusts: 9.0km/h
+🌊 Wind waves: 0.2m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217120000 +0000" channel="supertubos-surfline">
+    <title lang="en">🌊 2.5m @ 14s ONSHORE</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 6.0km/h W (ONSHORE)
+💨 Gusts: 11.0km/h
+🌊 Wind waves: 0.1m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217120000 +0000" channel="supertubos-meo">
+    <title lang="en">🌊 2.5m @ 14s ONSHORE</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 6.0km/h W (ONSHORE)
+💨 Gusts: 11.0km/h
+🌊 Wind waves: 0.1m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217120000 +0000" channel="molheleste-surfline">
+    <title lang="en">🌊 2.5m @ 14s ONSHORE</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 6.0km/h W (ONSHORE)
+💨 Gusts: 11.0km/h
+🌊 Wind waves: 0.1m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217120000 +0000" channel="molheleste-meo">
+    <title lang="en">🌊 2.5m @ 14s ONSHORE</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 6.0km/h W (ONSHORE)
+💨 Gusts: 11.0km/h
+🌊 Wind waves: 0.1m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217120000 +0000" channel="baia-meo">
+    <title lang="en">🌊 2.5m @ 14s CROSS</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 6.0km/h W (CROSS)
+💨 Gusts: 11.0km/h
+🌊 Wind waves: 0.1m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217120000 +0000" channel="cantinho-surfline">
+    <title lang="en">🌊 2.5m @ 14s CROSS</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 6.0km/h W (CROSS)
+💨 Gusts: 11.0km/h
+🌊 Wind waves: 0.1m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217120000 +0000" channel="cantinho-meo">
+    <title lang="en">🌊 2.5m @ 14s CROSS</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 6.0km/h W (CROSS)
+💨 Gusts: 11.0km/h
+🌊 Wind waves: 0.1m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217120000 +0000" channel="baleal-surfline">
+    <title lang="en">🌊 2.5m @ 14s CROSS</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 6.0km/h W (CROSS)
+💨 Gusts: 11.0km/h
+🌊 Wind waves: 0.1m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217120000 +0000" channel="lagide-surfline">
+    <title lang="en">🌊 2.5m @ 14s CROSS</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 6.0km/h W (CROSS)
+💨 Gusts: 11.0km/h
+🌊 Wind waves: 0.1m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217120000 +0000" channel="lagide-meo">
+    <title lang="en">🌊 2.5m @ 14s CROSS</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 6.0km/h W (CROSS)
+💨 Gusts: 11.0km/h
+🌊 Wind waves: 0.1m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217180000 +0000" channel="ericeira-surfline">
+    <title lang="en">🌊 2.6m @ 14s ONSHORE</title>
+    <desc lang="en">2.6m swell (AI error)
+
+🌊 Swell: 2.6m @ 14s
+💨 Wind: 12.0km/h W (ONSHORE)
+💨 Gusts: 26.0km/h
+🌊 Wind waves: 0.4m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217180000 +0000" channel="ericeira-meo">
+    <title lang="en">🌊 2.6m @ 14s ONSHORE</title>
+    <desc lang="en">2.6m swell (AI error)
+
+🌊 Swell: 2.6m @ 14s
+💨 Wind: 12.0km/h W (ONSHORE)
+💨 Gusts: 26.0km/h
+🌊 Wind waves: 0.4m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217180000 +0000" channel="supertubos-surfline">
+    <title lang="en">🌊 2.4m @ 14s ONSHORE</title>
+    <desc lang="en">2.4m swell (AI error)
+
+🌊 Swell: 2.4m @ 14s
+💨 Wind: 13.0km/h WSW (ONSHORE)
+💨 Gusts: 26.0km/h
+🌊 Wind waves: 0.3m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217180000 +0000" channel="supertubos-meo">
+    <title lang="en">🌊 2.4m @ 14s ONSHORE</title>
+    <desc lang="en">2.4m swell (AI error)
+
+🌊 Swell: 2.4m @ 14s
+💨 Wind: 13.0km/h WSW (ONSHORE)
+💨 Gusts: 26.0km/h
+🌊 Wind waves: 0.3m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217180000 +0000" channel="molheleste-surfline">
+    <title lang="en">🌊 2.4m @ 14s ONSHORE</title>
+    <desc lang="en">2.4m swell (AI error)
+
+🌊 Swell: 2.4m @ 14s
+💨 Wind: 13.0km/h WSW (ONSHORE)
+💨 Gusts: 26.0km/h
+🌊 Wind waves: 0.3m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217180000 +0000" channel="molheleste-meo">
+    <title lang="en">🌊 2.4m @ 14s ONSHORE</title>
+    <desc lang="en">2.4m swell (AI error)
+
+🌊 Swell: 2.4m @ 14s
+💨 Wind: 13.0km/h WSW (ONSHORE)
+💨 Gusts: 26.0km/h
+🌊 Wind waves: 0.3m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217180000 +0000" channel="baia-meo">
+    <title lang="en">🌊 2.4m @ 14s CROSS</title>
+    <desc lang="en">2.4m swell (AI error)
+
+🌊 Swell: 2.4m @ 14s
+💨 Wind: 13.0km/h WSW (CROSS)
+💨 Gusts: 26.0km/h
+🌊 Wind waves: 0.3m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217180000 +0000" channel="cantinho-surfline">
+    <title lang="en">🌊 2.4m @ 14s CROSS</title>
+    <desc lang="en">2.4m swell (AI error)
+
+🌊 Swell: 2.4m @ 14s
+💨 Wind: 13.0km/h WSW (CROSS)
+💨 Gusts: 26.0km/h
+🌊 Wind waves: 0.3m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217180000 +0000" channel="cantinho-meo">
+    <title lang="en">🌊 2.4m @ 14s CROSS</title>
+    <desc lang="en">2.4m swell (AI error)
+
+🌊 Swell: 2.4m @ 14s
+💨 Wind: 13.0km/h WSW (CROSS)
+💨 Gusts: 26.0km/h
+🌊 Wind waves: 0.3m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217180000 +0000" channel="baleal-surfline">
+    <title lang="en">🌊 2.4m @ 14s CROSS</title>
+    <desc lang="en">2.4m swell (AI error)
+
+🌊 Swell: 2.4m @ 14s
+💨 Wind: 13.0km/h WSW (CROSS)
+💨 Gusts: 26.0km/h
+🌊 Wind waves: 0.3m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217180000 +0000" channel="lagide-surfline">
+    <title lang="en">🌊 2.4m @ 14s CROSS</title>
+    <desc lang="en">2.4m swell (AI error)
+
+🌊 Swell: 2.4m @ 14s
+💨 Wind: 13.0km/h WSW (CROSS)
+💨 Gusts: 26.0km/h
+🌊 Wind waves: 0.3m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217180000 +0000" channel="lagide-meo">
+    <title lang="en">🌊 2.4m @ 14s CROSS</title>
+    <desc lang="en">2.4m swell (AI error)
+
+🌊 Swell: 2.4m @ 14s
+💨 Wind: 13.0km/h WSW (CROSS)
+💨 Gusts: 26.0km/h
+🌊 Wind waves: 0.3m</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
+  </programme>
+  <programme start="20261217180000 +0000" stop="20261218000000 +0000" channel="ericeira-surfline">
+    <title lang="en">🌊 2.7m @ 14s ONSHORE</title>
+    <desc lang="en">2.7m swell (AI error)
+
+🌊 Swell: 2.7m @ 14s
+💨 Wind: 11.0km/h WSW (ONSHORE)
+💨 Gusts: 23.0km/h
+🌊 Wind waves: 1.2m
+
+📋 Significant wind chop</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
+  </programme>
+  <programme start="20261217180000 +0000" stop="20261218000000 +0000" channel="ericeira-meo">
+    <title lang="en">🌊 2.7m @ 14s ONSHORE</title>
+    <desc lang="en">2.7m swell (AI error)
+
+🌊 Swell: 2.7m @ 14s
+💨 Wind: 11.0km/h WSW (ONSHORE)
+💨 Gusts: 23.0km/h
+🌊 Wind waves: 1.2m
+
+📋 Significant wind chop</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/ericeira_poster.jpg" />
+  </programme>
+  <programme start="20261217180000 +0000" stop="20261218000000 +0000" channel="supertubos-surfline">
+    <title lang="en">🌊 2.5m @ 14s ONSHORE</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 18.0km/h WSW (ONSHORE)
+💨 Gusts: 28.0km/h
+🌊 Wind waves: 1.2m
+
+📋 Significant wind chop</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
+  </programme>
+  <programme start="20261217180000 +0000" stop="20261218000000 +0000" channel="supertubos-meo">
+    <title lang="en">🌊 2.5m @ 14s ONSHORE</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 18.0km/h WSW (ONSHORE)
+💨 Gusts: 28.0km/h
+🌊 Wind waves: 1.2m
+
+📋 Significant wind chop</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/supertubos_poster.jpg" />
+  </programme>
+  <programme start="20261217180000 +0000" stop="20261218000000 +0000" channel="molheleste-surfline">
+    <title lang="en">🌊 2.5m @ 14s ONSHORE</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 18.0km/h WSW (ONSHORE)
+💨 Gusts: 28.0km/h
+🌊 Wind waves: 1.2m
+
+📋 Significant wind chop</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
+  </programme>
+  <programme start="20261217180000 +0000" stop="20261218000000 +0000" channel="molheleste-meo">
+    <title lang="en">🌊 2.5m @ 14s ONSHORE</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 18.0km/h WSW (ONSHORE)
+💨 Gusts: 28.0km/h
+🌊 Wind waves: 1.2m
+
+📋 Significant wind chop</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/molheleste_poster.jpg" />
+  </programme>
+  <programme start="20261217180000 +0000" stop="20261218000000 +0000" channel="baia-meo">
+    <title lang="en">🌊 2.5m @ 14s CROSS</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 18.0km/h WSW (CROSS)
+💨 Gusts: 28.0km/h
+🌊 Wind waves: 1.2m
+
+📋 Significant wind chop</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
+  </programme>
+  <programme start="20261217180000 +0000" stop="20261218000000 +0000" channel="cantinho-surfline">
+    <title lang="en">🌊 2.5m @ 14s CROSS</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 18.0km/h WSW (CROSS)
+💨 Gusts: 28.0km/h
+🌊 Wind waves: 1.2m
+
+📋 Significant wind chop</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
+  </programme>
+  <programme start="20261217180000 +0000" stop="20261218000000 +0000" channel="cantinho-meo">
+    <title lang="en">🌊 2.5m @ 14s CROSS</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 18.0km/h WSW (CROSS)
+💨 Gusts: 28.0km/h
+🌊 Wind waves: 1.2m
+
+📋 Significant wind chop</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/cantinho_poster.jpg" />
+  </programme>
+  <programme start="20261217180000 +0000" stop="20261218000000 +0000" channel="baleal-surfline">
+    <title lang="en">🌊 2.5m @ 14s CROSS</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 18.0km/h WSW (CROSS)
+💨 Gusts: 28.0km/h
+🌊 Wind waves: 1.2m
+
+📋 Significant wind chop</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/baleal_poster.jpg" />
+  </programme>
+  <programme start="20261217180000 +0000" stop="20261218000000 +0000" channel="lagide-surfline">
+    <title lang="en">🌊 2.5m @ 14s CROSS</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 18.0km/h WSW (CROSS)
+💨 Gusts: 28.0km/h
+🌊 Wind waves: 1.2m
+
+📋 Significant wind chop</desc>
+    <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
+  </programme>
+  <programme start="20261217180000 +0000" stop="20261218000000 +0000" channel="lagide-meo">
+    <title lang="en">🌊 2.5m @ 14s CROSS</title>
+    <desc lang="en">2.5m swell (AI error)
+
+🌊 Swell: 2.5m @ 14s
+💨 Wind: 18.0km/h WSW (CROSS)
+💨 Gusts: 28.0km/h
+🌊 Wind waves: 1.2m
+
+📋 Significant wind chop</desc>
     <icon src="https://raw.githubusercontent.com/OiErU/weather-dashboard/main/posters/lagide_poster.jpg" />
   </programme>
 </tv>
